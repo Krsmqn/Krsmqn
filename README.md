@@ -1,5 +1,7 @@
 # Hey, I'm Krsmqn.
 
+<img src="assets/jeep.gif" alt="Animated red Jeep" width="126" height="126" />
+
 I'm a Linux enthusiast, hardware tinkerer and independent developer. I enjoy building useful things, repurposing old hardware and making everyday technology work the way I want it to.
 
 Most of my projects start with a practical problem in my own setup and grow from there.
